@@ -1,1 +1,0 @@
-select * from  LA_DB.LA_SCHEMA.PERMANENT_TABLE;
